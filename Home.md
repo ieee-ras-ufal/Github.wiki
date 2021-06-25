@@ -6,5 +6,9 @@
  - [The Odin Project](https://www.theodinproject.com/paths/foundations/courses/foundations/lessons/git-basics)
  - [GitHub Learning Lab](https://lab.github.com/githubtraining/introduction-to-github)
 
+# Treinamento
+
+- [Vídeo](https://drive.google.com/file/d/1UJSMpAPHewdCMzQbthB-LM2d4pqA36Bz/view?usp=sharing)
+
 
 
